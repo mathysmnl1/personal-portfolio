@@ -1,0 +1,227 @@
+/*
+   1. REMISE À ZÉRO
+
+ */{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/*
+   2. VARIABLES : PALETTE NOIR ET BEIGE
+ */
+
+:root {
+    --couleur-principale: #18181B;
+    --couleur-foncee: #09090B;
+    --couleur-texte: #292524;
+    --couleur-fond: #F5F1E8;
+    --couleur-accent: #786044;
+    --couleur-liens: #D6C5AA;
+}
+
+
+/*
+   3. BODY : STYLE GÉNÉRAL
+   */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--couleur-texte);
+    background-color: var(--couleur-fond);
+}
+
+
+/* 
+   4. TITRES
+*/
+
+h1 {
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--couleur-principale);
+}
+
+h2 {
+    font-size: 28px;
+    color: var(--couleur-accent);
+    margin-bottom: 20px;
+}
+
+
+/* 
+   5. HEADER
+*/
+
+header {
+    background-color: var(--couleur-principale);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+}
+
+/* Photo de profil */
+
+header img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--couleur-liens);
+    margin: 20px 0;
+}
+
+
+/* =========================================
+   6. MENU DE NAVIGATION
+   ========================================= */
+
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav a {
+    color: var(--couleur-liens);
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+/* Le lien devient blanc au survol */
+
+nav a:hover {
+    color: white;
+}
+
+
+/* =========================================
+   7. CONTENU PRINCIPAL
+   ========================================= */
+
+main {
+    padding: 30px;
+}
+
+section {
+    margin-top: 30px;
+}
+
+
+/* =========================================
+   8. CARTES DES PROJETS
+   ========================================= */
+
+.projet {
+    width: 300px;
+    max-width: 100%;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid var(--couleur-liens);
+    border-radius: 10px;
+    background-color: white;
+}
+
+.projet h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   9. SECTION CONTACT
+   ========================================= */
+
+#contact {
+    background-color: white;
+    padding: 24px;
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   10. BOUTON
+   ========================================= */
+
+button {
+    background-color: var(--couleur-principale);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Le bouton devient plus foncé au survol */
+
+button:hover {
+    background-color: var(--couleur-foncee);
+}
+/* =========================================
+   FORMULAIRE DE CONTACT
+   ========================================= */
+
+/* Conteneur du formulaire */
+#contact {
+    max-width: 700px;             /* Largeur maximale */
+    margin: 30px auto;            /* Centre le formulaire */
+    padding: 24px;                /* Espacement intérieur */
+    background-color: white;
+    border-radius: 10px;          /* Arrondit les coins */
+}
+
+/* Formulaire */
+form {
+    margin-top: 20px;
+}
+
+/* Titres des champs */
+form label {
+    display: block;              /* Place le titre sur sa propre ligne */
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Champs de saisie et zone de message */
+form input, form textarea {
+    width: 100%;                 /* Occupe toute la largeur disponible */
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--couleur-liens);
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Lorsqu'on clique sur un champ */
+form input:focus, form textarea:focus {
+    outline: 2px solid var(--couleur-accent);
+}
+
+/* Zone de message */
+form textarea {
+    resize: vertical;            /* Redimensionnement vertical uniquement */
+}
+
+/* Bouton Envoyer */
+form button {
+    background-color: var(--couleur-principale);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Lorsqu'on survole le bouton */
+form button:hover {
+    background-color: var(--couleur-foncee);
+}
