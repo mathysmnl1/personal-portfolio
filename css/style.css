@@ -318,9 +318,7 @@ footer a {
 }
 
 
-/* ============================
-   14. PAGE CONTACT
-   ============================ */
+/* 14. PAGE CONTACT*/
 
 .contact-info {
     padding: 25px 0;
@@ -361,6 +359,113 @@ footer a {
 
     .contact-info {
         padding: 10px 0;
+    }
+
+}
+
+
+/* ============================
+   15. BOUTON MODE SOMBRE
+   ============================ */
+
+.bouton-theme {
+    background-color: transparent;
+    color: var(--couleur-liens);
+    border: 1px solid var(--couleur-liens);
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.bouton-theme:hover {
+    background-color: var(--couleur-liens);
+    color: #18181B;
+}
+
+
+/*16. MODE SOMBRE*/
+
+.sombre {
+    --couleur-principale: #F5F1E8;
+    --couleur-foncee: #09090B;
+    --couleur-texte: #E7E5E4;
+    --couleur-fond: #18181B;
+    --couleur-accent: #D6C5AA;
+    --couleur-liens: #525252;
+    --couleur-blanche: #27272A;
+}
+
+.sombre header,
+.sombre footer {
+    background-color: #09090B;
+}
+
+.sombre .navbar-brand,
+.sombre .nav-link,
+.sombre footer a,
+.sombre footer p {
+    color: #F5F1E8;
+}
+
+.sombre .projet {
+    background-color: var(--couleur-blanche);
+    color: var(--couleur-texte);
+}
+
+.sombre .projet-futur {
+    background-color: transparent;
+}
+
+.sombre .bouton-principal,
+.sombre form button {
+    background-color: #D6C5AA;
+    color: #18181B;
+}
+
+.sombre .bouton-secondaire {
+    color: #F5F1E8;
+    border-color: #D6C5AA;
+}
+
+.sombre input,
+.sombre textarea {
+    background-color: #18181B;
+    color: #F5F1E8;
+}
+
+.sombre input::placeholder,
+.sombre textarea::placeholder {
+    color: #A8A29E;
+}
+
+.sombre .bouton-theme {
+    color: #D6C5AA;
+    border-color: #D6C5AA;
+}
+
+.sombre .bouton-theme:hover {
+    background-color: #D6C5AA;
+    color: #18181B;
+}
+
+
+/*17. Adaptation mobile du bouton */
+
+@media (max-width: 768px) {
+
+    .bouton-theme {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+    }
+
+    .navbar-nav {
+        flex-wrap: wrap;
+        align-items: center;
     }
 
 }

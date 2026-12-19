@@ -1,5 +1,5 @@
 
-// Récupération du bouton et du body
+// Récupération des éléments HTML
 const bouton = document.querySelector("#mode-sombre");
 const body = document.querySelector("body");
 
@@ -16,5 +16,5 @@ function changerTheme() {
 
 }
 
-// Détection du clic sur le bouton
+// Détection du clic
 bouton.addEventListener("click", changerTheme);
